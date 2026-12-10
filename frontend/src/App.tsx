@@ -33,7 +33,7 @@ function App() {
           <UsersList users={users} onDelete={deleteUser} />
         </div>
       </div>
-      <div className="mt-5">
+      <div className="mt-5 d-flex flex-column gap-2">
         <ProductSearch onSearch={setSearchQuery} />
         <ProductsList products={visibleProducts} onAddToBasket={addToBasket} />
       </div>
