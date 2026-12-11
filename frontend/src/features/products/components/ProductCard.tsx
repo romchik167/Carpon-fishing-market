@@ -1,10 +1,13 @@
 import { Button } from "../../../components/ui/Button";
+import { useCart } from "../../cart/hooks/useCart";
 import type { ProductCardProps } from "../types";
 
+
 export function ProductCard({
-  product: { productId, imageUrl, title, category, price, specs, stock },
-  onAddToBasket,
+  product,
 }: ProductCardProps) {
+  const  { imageUrl, title, category, price, specs, stock } = product;
+  const { addCartItem } = useCart();
   return (
     <div className="card h-100">
       <img src={imageUrl} alt={title} className="card-img-top" style={{ height: "160px", objectFit: "cover" }}/>
@@ -20,7 +23,7 @@ export function ProductCard({
           variant="primary"
           size="sm"
           className="mt-auto"
-          onClick={() => onAddToBasket(productId)}
+          onClick={() => addCartItem(product)}
         >
           Додати до кошику
         </Button>
