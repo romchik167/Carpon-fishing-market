@@ -13,9 +13,7 @@ export interface ProductSearchProps {
 }
 export interface ProductCardProps {
   product: Product;
-  onAddToBasket: (productId: number) => void;
 }
 export interface ProductListProps {
   products: Product[];
-  onAddToBasket: (productId: number) => void;
 }
