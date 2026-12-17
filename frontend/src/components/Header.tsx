@@ -1,16 +1,17 @@
+import { Link } from "react-router-dom";
 import { useCart } from "../features/cart/hooks/useCart";
 
 export function Header() {
   const { totalQuantity } = useCart();
   return (
     <nav className="container navbar bg-light border rounded px-3 py-2 mb-3">
-      <div className="navbar-brand fw-bold mb-0">Carpon market</div>
-      <div className="d-flex align-items-center gap-2 fw-semibold">
+      <Link to={"/"} className="navbar-brand fw-bold mb-0">Carpon market</Link>
+      <Link to={"/cart"} className="d-flex align-items-center gap-2 fw-semibold">
         <span>Корзина</span>
         <span className="badge text-dark rounded-pill">
           ({totalQuantity})
         </span>
-      </div>
+      </Link>
     </nav>
   );
 }
