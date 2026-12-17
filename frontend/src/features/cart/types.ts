@@ -7,8 +7,11 @@ export interface CartItem {
 export interface CartContextValue {
   cartItems: CartItem[];
   cartSum: number;
-  cartItemQuantity: number;
+  totalQuantity: number;
   changeCartItemQuantity: (productIdToChangeQuantity: number, delta: number) => void;
   addCartItem: (product: Product) => void;
   deleteCartItem: (productIdToDelete: number) => void;
+}
+export interface CartItemRowProps {
+  cartItem: CartItem;
 }

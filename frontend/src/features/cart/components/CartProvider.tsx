@@ -7,7 +7,10 @@ export const CartContext = createContext<CartContextValue | null>(null);
 const CART_STORAGE_KEY = "carpon_cart_items";
 
 export function CartProvider({ children }: { children: ReactNode }) {
-  const [cartItems, setCartItems] = useLocalStorage<CartItem[]>(CART_STORAGE_KEY, []);
+  const [cartItems, setCartItems] = useLocalStorage<CartItem[]>(
+    CART_STORAGE_KEY,
+    [],
+  );
 
   const addCartItem = (product: Product) => {
     if (product.stock <= 0) return;
@@ -55,7 +58,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     });
   };
 
-  const cartItemQuantity = cartItems.reduce(
+  const totalQuantity = cartItems.reduce(
     (acc, cartItem) => acc + cartItem.count,
     0,
   );
@@ -68,7 +71,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
       value={{
         cartItems,
         cartSum,
-        cartItemQuantity,
+        totalQuantity,
         changeCartItemQuantity,
         addCartItem,
         deleteCartItem,

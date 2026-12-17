@@ -7,6 +7,7 @@ import { UserForm } from "./features/users/components/UserForm";
 import { UsersList } from "./features/users/components/UsersList";
 import { useUsers } from "./features/users/hooks/useUsers";
 import { CartProvider } from "./features/cart/components/CartProvider";
+import { CartSummary } from "./features/cart/components/CartSummary";
 
 function App() {
   const { users, addUser, deleteUser } = useUsers();
@@ -36,6 +37,9 @@ function App() {
           <ProductsList
             products={visibleProducts}
           />
+        </div>
+        <div>
+          <CartSummary />
         </div>
       </div>
     </CartProvider>
