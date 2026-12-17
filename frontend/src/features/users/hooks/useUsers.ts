@@ -1,22 +1,10 @@
-import { useEffect, useState } from "react";
 import type { UserData } from "../types.ts";
+import { useLocalStorage } from "../../../hooks/useLocalStorage.ts";
 
 const USERS_STORAGE_KEY = "carpon_market_users";
 
 export function useUsers() {
-  const [users, setUsers] = useState<UserData[]>(() => {
-    try {
-      const userDataFromStorage = localStorage.getItem(USERS_STORAGE_KEY);
-      return userDataFromStorage
-        ? (JSON.parse(userDataFromStorage) as UserData[])
-        : [];
-    } catch {
-      return [];
-    }
-  });
-  useEffect(() => {
-    localStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(users));
-  }, [users]);
+  const [users, setUsers] = useLocalStorage<UserData[]>(USERS_STORAGE_KEY, []);
   const addUser = (userData: UserData) => {
     setUsers((prev) => {
       const newUser: UserData = {
