@@ -8,6 +8,7 @@ import { UsersList } from "./features/users/components/UsersList";
 import { useUsers } from "./features/users/hooks/useUsers";
 import { CartProvider } from "./features/cart/components/CartProvider";
 import { CartSummary } from "./features/cart/components/CartSummary";
+import { Header } from "./components/Header";
 
 function App() {
   const { users, addUser, deleteUser } = useUsers();
@@ -24,6 +25,7 @@ function App() {
   return (
     <CartProvider>
       <div className="container-fluid py-4 px-4">
+        <Header />
         <div className="row g-4 align-items-start">
           <div className="col-12 col-md-5 col-lg-4">
             <UserForm onAddUser={addUser} />
