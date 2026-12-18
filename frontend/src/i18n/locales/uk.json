@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "logoAlt": "Carpon market — на головну",
+    "catalog": "Каталог",
+    "species": "Вид риби",
+    "aiAssistant": "ШІ-підбір",
+    "languageLabel": "Вибір мови",
+    "login": "Увійти",
+    "profile": "Профіль",
+    "myOrders": "Мої замовлення",
+    "admin": "Адмін",
+    "logout": "Вийти",
+    "cart": "Кошик",
+    "menuToggle": "Меню"
+  },
+  "species": {
+    "all": "Усі види",
+    "carp": "Короп",
+    "pike": "Щука",
+    "catfish": "Сом",
+    "crucian": "Карась",
+    "tench": "Лин",
+    "popularIn": "Найпопулярніший в",
+    "topAnglers": "Топ риболовів",
+    "titlesCount": "Титули",
+    "wikipedia": "Вікіпедія"
+  },
+  "categories": {
+    "all": "Усі",
+    "rods": "Вудилища",
+    "reels": "Котушки",
+    "other": "Інше"
+  },
+  "catalog": {
+    "searchPlaceholder": "Пошук товарів...",
+    "empty": "Продуктів не знайдено",
+    "resetFilters": "Скинути фільтри",
+    "inStock": "В наявності",
+    "outOfStock": "Немає в наявності",
+    "leftInStock": "Залишилось: {{count}}",
+    "addToCart": "В кошик",
+    "added": "Додано",
+    "currency": "грн"
+  },
+  "cart": {
+    "title": "Кошик",
+    "empty": "Кошик порожній",
+    "backToCatalog": "Назад до каталогу",
+    "remove": "Видалити",
+    "clear": "Очистити кошик",
+    "total": "Разом",
+    "checkout": "Оформити замовлення",
+    "guestNote": "Можна замовити без реєстрації",
+    "customerName": "Ім'я",
+    "customerPhone": "Телефон",
+    "customerEmail": "Електронна пошта",
+    "placeOrder": "Підтвердити замовлення",
+    "orderSuccess": "Замовлення оформлено!",
+    "stockError": "Недостатньо товару на складі",
+    "itemUnavailable": "Товар більше недоступний"
+  },
+  "auth": {
+    "loginTitle": "Вхід",
+    "registerTitle": "Реєстрація",
+    "email": "Електронна пошта",
+    "password": "Пароль",
+    "name": "Ім'я",
+    "submitLogin": "Увійти",
+    "submitRegister": "Створити акаунт",
+    "noAccount": "Немає акаунта?",
+    "hasAccount": "Вже є акаунт?",
+    "invalidCredentials": "Невірний email або пароль",
+    "emailTaken": "Цей email вже використовується",
+    "accountBlocked": "Акаунт заблоковано"
+  },
+  "ai": {
+    "title": "ШІ-підбір снастей",
+    "speciesLabel": "На яку рибу?",
+    "waterLabel": "Водойма",
+    "waterLake": "Озеро / ставок",
+    "waterRiver": "Річка",
+    "budgetLabel": "Бюджет",
+    "notesPlaceholder": "Додаткові побажання...",
+    "submit": "Підібрати комплект",
+    "loading": "Підбираю снасті...",
+    "unavailable": "ШІ-помічник тимчасово недоступний"
+  },
+  "admin": {
+    "usersTitle": "Користувачі",
+    "role": "Роль",
+    "status": "Статус",
+    "active": "Активний",
+    "blocked": "Заблокований",
+    "block": "Заблокувати",
+    "unblock": "Розблокувати",
+    "delete": "Видалити",
+    "confirmDelete": "Видалити цього користувача?",
+    "cannotModifySelf": "Не можна змінити власний акаунт"
+  },
+  "common": {
+    "loading": "Завантаження...",
+    "error": "Сталася помилка",
+    "networkError": "Немає з'єднання з сервером",
+    "retry": "Спробувати ще раз",
+    "save": "Зберегти",
+    "cancel": "Скасувати",
+    "notFoundTitle": "Сторінку не знайдено",
+    "goHome": "На головну",
+    "requiredField": "Обов'язкове поле",
+    "invalidEmail": "Некоректний email"
+  }
+}

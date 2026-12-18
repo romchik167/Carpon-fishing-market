@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "logoAlt": "Carpon market — на главную",
+    "catalog": "Каталог",
+    "species": "Вид рыбы",
+    "aiAssistant": "ИИ-подбор",
+    "languageLabel": "Выбор языка",
+    "login": "Войти",
+    "profile": "Профиль",
+    "myOrders": "Мои заказы",
+    "admin": "Админ",
+    "logout": "Выйти",
+    "cart": "Корзина",
+    "menuToggle": "Меню"
+  },
+  "species": {
+    "all": "Все виды",
+    "carp": "Карп",
+    "pike": "Щука",
+    "catfish": "Сом",
+    "crucian": "Карась",
+    "tench": "Линь",
+    "popularIn": "Самый популярный в",
+    "topAnglers": "Топ рыболовов",
+    "titlesCount": "Титулы",
+    "wikipedia": "Википедия"
+  },
+  "categories": {
+    "all": "Все",
+    "rods": "Удилища",
+    "reels": "Катушки",
+    "other": "Другое"
+  },
+  "catalog": {
+    "searchPlaceholder": "Поиск товаров...",
+    "empty": "Товары не найдены",
+    "resetFilters": "Сбросить фильтры",
+    "inStock": "В наличии",
+    "outOfStock": "Нет в наличии",
+    "leftInStock": "Осталось: {{count}}",
+    "addToCart": "В корзину",
+    "added": "Добавлено",
+    "currency": "грн"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Корзина пуста",
+    "backToCatalog": "Назад в каталог",
+    "remove": "Удалить",
+    "clear": "Очистить корзину",
+    "total": "Итого",
+    "checkout": "Оформить заказ",
+    "guestNote": "Можно заказать без регистрации",
+    "customerName": "Имя",
+    "customerPhone": "Телефон",
+    "customerEmail": "Электронная почта",
+    "placeOrder": "Подтвердить заказ",
+    "orderSuccess": "Заказ оформлен!",
+    "stockError": "Недостаточно товара на складе",
+    "itemUnavailable": "Товар больше недоступен"
+  },
+  "auth": {
+    "loginTitle": "Вход",
+    "registerTitle": "Регистрация",
+    "email": "Электронная почта",
+    "password": "Пароль",
+    "name": "Имя",
+    "submitLogin": "Войти",
+    "submitRegister": "Создать аккаунт",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "invalidCredentials": "Неверный email или пароль",
+    "emailTaken": "Этот email уже используется",
+    "accountBlocked": "Аккаунт заблокирован"
+  },
+  "ai": {
+    "title": "ИИ-подбор снастей",
+    "speciesLabel": "На какую рыбу?",
+    "waterLabel": "Водоём",
+    "waterLake": "Озеро / пруд",
+    "waterRiver": "Река",
+    "budgetLabel": "Бюджет",
+    "notesPlaceholder": "Дополнительные пожелания...",
+    "submit": "Подобрать комплект",
+    "loading": "Подбираю снасти...",
+    "unavailable": "ИИ-помощник временно недоступен"
+  },
+  "admin": {
+    "usersTitle": "Пользователи",
+    "role": "Роль",
+    "status": "Статус",
+    "active": "Активный",
+    "blocked": "Заблокирован",
+    "block": "Заблокировать",
+    "unblock": "Разблокировать",
+    "delete": "Удалить",
+    "confirmDelete": "Удалить этого пользователя?",
+    "cannotModifySelf": "Нельзя изменить собственный аккаунт"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "networkError": "Нет соединения с сервером",
+    "retry": "Попробовать снова",
+    "save": "Сохранить",
+    "cancel": "Отменить",
+    "notFoundTitle": "Страница не найдена",
+    "goHome": "На главную",
+    "requiredField": "Обязательное поле",
+    "invalidEmail": "Некорректный email"
+  }
+}

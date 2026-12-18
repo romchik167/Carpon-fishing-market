@@ -1,4 +1,5 @@
 // npm i && npm run dev
+import "./i18n"
 import { CartProvider } from "./features/cart/components/CartProvider";
 import { Header } from "./components/Header";
 import { BrowserRouter, Route, Routes } from "react-router-dom";

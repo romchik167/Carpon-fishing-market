@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "logoAlt": "Carpon market — Home",
+    "catalog": "Catalog",
+    "species": "Fish species",
+    "aiAssistant": "AI Finder",
+    "languageLabel": "Language",
+    "login": "Log in",
+    "profile": "Profile",
+    "myOrders": "My orders",
+    "admin": "Admin",
+    "logout": "Log out",
+    "cart": "Cart",
+    "menuToggle": "Menu"
+  },
+  "species": {
+    "all": "All species",
+    "carp": "Carp",
+    "pike": "Pike",
+    "catfish": "Catfish",
+    "crucian": "Crucian carp",
+    "tench": "Tench",
+    "popularIn": "Most popular in",
+    "topAnglers": "Top anglers",
+    "titlesCount": "Titles",
+    "wikipedia": "Wikipedia"
+  },
+  "categories": {
+    "all": "All",
+    "rods": "Rods",
+    "reels": "Reels",
+    "other": "Other"
+  },
+  "catalog": {
+    "searchPlaceholder": "Search products...",
+    "empty": "No products found",
+    "resetFilters": "Reset filters",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "leftInStock": "Left: {{count}}",
+    "addToCart": "Add to cart",
+    "added": "Added",
+    "currency": "UAH"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "backToCatalog": "Back to catalog",
+    "remove": "Remove",
+    "clear": "Clear cart",
+    "total": "Total",
+    "checkout": "Checkout",
+    "guestNote": "You can order as a guest",
+    "customerName": "Name",
+    "customerPhone": "Phone",
+    "customerEmail": "Email",
+    "placeOrder": "Place order",
+    "orderSuccess": "Order placed!",
+    "stockError": "Not enough stock",
+    "itemUnavailable": "Item is no longer available"
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "registerTitle": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "submitLogin": "Log in",
+    "submitRegister": "Create account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "invalidCredentials": "Invalid email or password",
+    "emailTaken": "Email is already in use",
+    "accountBlocked": "Account is blocked"
+  },
+  "ai": {
+    "title": "AI Tackle Finder",
+    "speciesLabel": "Target fish?",
+    "waterLabel": "Water type",
+    "waterLake": "Lake / pond",
+    "waterRiver": "River",
+    "budgetLabel": "Budget",
+    "notesPlaceholder": "Extra preferences...",
+    "submit": "Find setup",
+    "loading": "Finding gear...",
+    "unavailable": "AI assistant is temporarily unavailable"
+  },
+  "admin": {
+    "usersTitle": "Users",
+    "role": "Role",
+    "status": "Status",
+    "active": "Active",
+    "blocked": "Blocked",
+    "block": "Block",
+    "unblock": "Unblock",
+    "delete": "Delete",
+    "confirmDelete": "Delete this user?",
+    "cannotModifySelf": "You cannot modify your own account"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "networkError": "Cannot reach the server",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "notFoundTitle": "Page not found",
+    "goHome": "Go home",
+    "requiredField": "Required field",
+    "invalidEmail": "Invalid email"
+  }
+}
