@@ -1,7 +1,12 @@
 import type { ComponentProps } from "react";
 
 type ButtonProps = ComponentProps<"button"> & {
-  variant?: "success" | "primary" | "danger" | "outline-secondary";
+  variant?:
+    | "success"
+    | "primary"
+    | "outline-primary"
+    | "danger"
+    | "outline-secondary";
   size?: "sm" | "lg";
 };
 export function Button({

@@ -1,4 +1,9 @@
 export type ProductCategory = "rods" | "reels" | "other";
+export type ProductsCategoryFilter = ProductCategory | "all";
+export interface ProductsCategoryOptions {
+  value: ProductsCategoryFilter;
+  label: string;
+}
 export interface Product {
   productId: number;
   title: string;
