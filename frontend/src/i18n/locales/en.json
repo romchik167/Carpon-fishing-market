@@ -40,7 +40,17 @@
     "leftInStock": "Left: {{count}}",
     "addToCart": "Add to cart",
     "added": "Added",
-    "currency": "UAH"
+    "currency": "UAH",
+    "pieces": "pcs",
+    "clear": "Clear",
+    "products": {
+      "1": { "title": "Shimano Ultegra 14000 XTD Reel", "specs": "Gear ratio 4.3:1, weight 645 g, 5+1 bearings" },
+      "2": { "title": "Fox Horizon X4 13ft 3.5lb Carp Rod", "specs": "Length 3.96 m, test 3.5 lb, 50 mm butt ring, 2 sections" },
+      "3": { "title": "Delkim Txi-D 3+1 Bite Alarm Set", "specs": "3 alarms + receiver, water-resistant, vibration sensor" },
+      "4": { "title": "Daiwa Emblem 45 SCW QD Reel", "specs": "45 mm spool, gear ratio 4.9:1, quick drag" },
+      "5": { "title": "Korda Funnel Web PVA System 7m", "specs": "25 mm diameter, 7 m length, all-season dissolving" },
+      "6": { "title": "Sportex Catapult CS-4 Spod 13ft 5.5lb Rod", "specs": "Length 3.96 m, test 5.5 lb, T800 carbon" }
+    }
   },
   "cart": {
     "title": "Cart",
@@ -57,7 +67,12 @@
     "placeOrder": "Place order",
     "orderSuccess": "Order placed!",
     "stockError": "Not enough stock",
-    "itemUnavailable": "Item is no longer available"
+    "itemUnavailable": "Item is no longer available",
+    "emptyNow": "The cart is currently empty",
+    "pricePerItem": "Price per item",
+    "quantity": "Quantity",
+    "sum": "Total",
+    "payable": "Total to pay"
   },
   "auth": {
     "loginTitle": "Log in",
@@ -65,13 +80,27 @@
     "email": "Email",
     "password": "Password",
     "name": "Name",
+    "userAge": "User Age",
     "submitLogin": "Log in",
     "submitRegister": "Create account",
     "noAccount": "Don't have an account?",
     "hasAccount": "Already have an account?",
     "invalidCredentials": "Invalid email or password",
     "emailTaken": "Email is already in use",
-    "accountBlocked": "Account is blocked"
+    "accountBlocked": "Account is blocked",
+    "nameRequired": "Name is required",
+    "minLength": "Minimum length",
+    "maxLength": "Maximum length",
+    "weakPassword": "Weak password",
+    "nameOnlySpaces": "Cannot contain only spaces",
+    "emailRequired": "Email is required",
+    "ageRequired": "Age is required",
+    "ageMin": "Age must be at least 14",
+    "ageMax": "Enter a realistic age (up to 100)",
+    "namePlaceholder": "Example",
+    "emailPlaceholder": "example@gmail.com",
+    "agePlaceholder": "18",
+    "addUser": "Add user"
   },
   "ai": {
     "title": "AI Tackle Finder",
@@ -87,6 +116,8 @@
   },
   "admin": {
     "usersTitle": "Users",
+    "userCardTitle": "User",
+    "userId": "User ID",
     "role": "Role",
     "status": "Status",
     "active": "Active",
@@ -95,7 +126,8 @@
     "unblock": "Unblock",
     "delete": "Delete",
     "confirmDelete": "Delete this user?",
-    "cannotModifySelf": "You cannot modify your own account"
+    "cannotModifySelf": "You cannot modify your own account",
+    "usersEmpty": "No users found"
   },
   "common": {
     "loading": "Loading...",

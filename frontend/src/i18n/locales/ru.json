@@ -40,7 +40,17 @@
     "leftInStock": "Осталось: {{count}}",
     "addToCart": "В корзину",
     "added": "Добавлено",
-    "currency": "грн"
+    "currency": "грн",
+    "pieces": "шт",
+    "clear": "Очистить",
+    "products": {
+      "1": { "title": "Катушка Shimano Ultegra 14000 XTD", "specs": "Передаточное число 4.3:1, вес 645 г, 5+1 подшипников" },
+      "2": { "title": "Карповое удилище Fox Horizon X4 13ft 3.5lb", "specs": "Длина 3.96 м, тест 3.5 lb, входное кольцо 50 мм, 2 секции" },
+      "3": { "title": "Набор сигнализаторов Delkim Txi-D 3+1", "specs": "3 сигнализатора + пейджер, влагозащита, вибросенсор" },
+      "4": { "title": "Катушка Daiwa Emblem 45 SCW QD", "specs": "Шпуля 45 мм, передаточное число 4.9:1, быстрый фрикцион" },
+      "5": { "title": "PVA-сетка Korda Funnel Web PVA System 7m", "specs": "Диаметр 25 мм, длина 7 м, всесезонная растворимость" },
+      "6": { "title": "Спод-удилище Sportex Catapult CS-4 Spod 13ft 5.5lb", "specs": "Длина 3.96 м, тест 5.5 lb, карбон T800" }
+    }
   },
   "cart": {
     "title": "Корзина",
@@ -57,7 +67,12 @@
     "placeOrder": "Подтвердить заказ",
     "orderSuccess": "Заказ оформлен!",
     "stockError": "Недостаточно товара на складе",
-    "itemUnavailable": "Товар больше недоступен"
+    "itemUnavailable": "Товар больше недоступен",
+    "emptyNow": "Сейчас корзина пуста",
+    "pricePerItem": "Цена за штуку",
+    "quantity": "Количество",
+    "sum": "Сумма",
+    "payable": "К оплате"
   },
   "auth": {
     "loginTitle": "Вход",
@@ -65,13 +80,27 @@
     "email": "Электронная почта",
     "password": "Пароль",
     "name": "Имя",
+    "userAge": "Возраст пользователя",
     "submitLogin": "Войти",
     "submitRegister": "Создать аккаунт",
     "noAccount": "Нет аккаунта?",
     "hasAccount": "Уже есть аккаунт?",
     "invalidCredentials": "Неверный email или пароль",
     "emailTaken": "Этот email уже используется",
-    "accountBlocked": "Аккаунт заблокирован"
+    "accountBlocked": "Аккаунт заблокирован",
+    "nameRequired": "Имя обязательно",
+    "minLength": "Минимальная длина",
+    "maxLength": "Максимальная длина",
+    "weakPassword": "Слабый пароль",
+    "nameOnlySpaces": "Нельзя вводить только пробелы",
+    "emailRequired": "Электронная почта обязательна",
+    "ageRequired": "Возраст обязателен",
+    "ageMin": "Возраст должен быть не менее 14 лет",
+    "ageMax": "Введите реальный возраст (до 100)",
+    "namePlaceholder": "Пример",
+    "emailPlaceholder": "example@gmail.com",
+    "agePlaceholder": "18",
+    "addUser": "Добавить пользователя"
   },
   "ai": {
     "title": "ИИ-подбор снастей",
@@ -87,6 +116,8 @@
   },
   "admin": {
     "usersTitle": "Пользователи",
+    "userCardTitle": "Пользователь",
+    "userId": "ID пользователя",
     "role": "Роль",
     "status": "Статус",
     "active": "Активный",
@@ -95,7 +126,8 @@
     "unblock": "Разблокировать",
     "delete": "Удалить",
     "confirmDelete": "Удалить этого пользователя?",
-    "cannotModifySelf": "Нельзя изменить собственный аккаунт"
+    "cannotModifySelf": "Нельзя изменить собственный аккаунт",
+    "usersEmpty": "Список пользователей пуст"
   },
   "common": {
     "loading": "Загрузка...",

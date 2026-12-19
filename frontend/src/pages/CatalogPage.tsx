@@ -4,28 +4,25 @@ import { ProductsList } from "../features/products/components/ProductsList";
 import { MOCK_PRODUCTS } from "../features/products/data/mockProducts";
 import type {
   ProductsCategoryFilter,
-  ProductsCategoryOptions,
 } from "../features/products/types";
 import { Button } from "../components/ui/Button";
-const PRODUCTS_CATEGORY_OPTIONS: ProductsCategoryOptions[] = [
+import { useTranslation } from "react-i18next";
+const PRODUCTS_CATEGORY_OPTIONS: { value: ProductsCategoryFilter }[] = [
   {
     value: "all",
-    label: "Усі",
   },
   {
     value: "rods",
-    label: "Вудилища",
   },
   {
     value: "reels",
-    label: "Котушки",
   },
   {
     value: "other",
-    label: "Інше",
   },
 ];
 export function CatalogPage() {
+  const { t } = useTranslation();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] =
     useState<ProductsCategoryFilter>("all");
@@ -57,13 +54,13 @@ export function CatalogPage() {
               }
               onClick={() => setSelectedCategory(productCategoriesItem.value)}
             >
-              {productCategoriesItem.label}
+              {t(`categories.${productCategoriesItem.value}`)}
             </Button>
           );
         })}
       </div>
       {visibleProducts.length === 0 ? (
-        <h5>Продуктів не знайдено</h5>
+        <h5>{t("catalog.empty")}</h5>
       ) : (
         <ProductsList products={visibleProducts} />
       )}

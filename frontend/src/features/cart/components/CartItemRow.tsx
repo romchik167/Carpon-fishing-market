@@ -1,18 +1,24 @@
 import { Button } from "../../../components/ui/Button";
 import { useCart } from "../hooks/useCart";
 import type { CartItemRowProps } from "../types";
+import { useTranslation } from "react-i18next";
 
 export function CartItemRow({ cartItem }: CartItemRowProps) {
   const { deleteCartItem, changeCartItemQuantity } = useCart();
+  const { t } = useTranslation();
   const { price, stock, title } = cartItem.product;
+  const localizedTitle = t(
+    `catalog.products.${cartItem.product.productId}.title`,
+    { defaultValue: title },
+  );
   const count = cartItem.count;
   const cartItemSum = count * price;
   return (
     <div className="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 p-3 border rounded">
       <div>
-        <span className="fw-semibold d-block">{title}</span>
+        <span className="fw-semibold d-block">{localizedTitle}</span>
         <div className="text-muted small d-flex gap-1">
-          <span>Ціна за штуку:</span>
+          <span>{t("cart.pricePerItem")}:</span>
           <span>{price}</span>
         </div>
       </div>
@@ -27,7 +33,7 @@ export function CartItemRow({ cartItem }: CartItemRowProps) {
           >
             -
           </Button>
-          <span>Кількість:</span>
+          <span>{t("cart.quantity")}:</span>
           <span className="fw-semibold">{count}</span>
           <Button
             size="sm"
@@ -40,13 +46,13 @@ export function CartItemRow({ cartItem }: CartItemRowProps) {
             +
           </Button>
         </div>
-        <div className="fw-semibold">Сума: {cartItemSum}</div>
+        <div className="fw-semibold">{t("cart.sum")}: {cartItemSum}</div>
         <Button
           size="sm"
           variant="danger"
           onClick={() => deleteCartItem(cartItem.product.productId)}
         >
-          Видалити
+          {t("cart.remove")}
         </Button>
       </div>
     </div>

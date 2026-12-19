@@ -40,7 +40,17 @@
     "leftInStock": "Залишилось: {{count}}",
     "addToCart": "В кошик",
     "added": "Додано",
-    "currency": "грн"
+    "currency": "грн",
+    "pieces": "шт",
+    "clear": "Очистити",
+    "products": {
+      "1": { "title": "Котушка Shimano Ultegra 14000 XTD", "specs": "Передавальне число 4.3:1, вага 645 г, 5+1 підшипників" },
+      "2": { "title": "Коропове вудилище Fox Horizon X4 13ft 3.5lb", "specs": "Довжина 3.96 м, тест 3.5 lb, вхідне кільце 50 мм, 2 секції" },
+      "3": { "title": "Набір сигналізаторів Delkim Txi-D 3+1", "specs": "3 сигналізатори + пейджер, вологозахист, вібросенсор" },
+      "4": { "title": "Котушка Daiwa Emblem 45 SCW QD", "specs": "Шпуля 45 мм, передавальне число 4.9:1, швидкий фрикціон" },
+      "5": { "title": "ПВА-сітка Korda Funnel Web PVA System 7m", "specs": "Діаметр 25 мм, довжина 7 м, всесезонна розчинність" },
+      "6": { "title": "Спод-вудилище Sportex Catapult CS-4 Spod 13ft 5.5lb", "specs": "Довжина 3.96 м, тест 5.5 lb, карбон T800" }
+    }
   },
   "cart": {
     "title": "Кошик",
@@ -57,7 +67,12 @@
     "placeOrder": "Підтвердити замовлення",
     "orderSuccess": "Замовлення оформлено!",
     "stockError": "Недостатньо товару на складі",
-    "itemUnavailable": "Товар більше недоступний"
+    "itemUnavailable": "Товар більше недоступний",
+    "emptyNow": "Наразі кошик порожній",
+    "pricePerItem": "Ціна за штуку",
+    "quantity": "Кількість",
+    "sum": "Сума",
+    "payable": "До сплати"
   },
   "auth": {
     "loginTitle": "Вхід",
@@ -65,13 +80,27 @@
     "email": "Електронна пошта",
     "password": "Пароль",
     "name": "Ім'я",
+    "userAge": "Вік користувача",
     "submitLogin": "Увійти",
     "submitRegister": "Створити акаунт",
     "noAccount": "Немає акаунта?",
     "hasAccount": "Вже є акаунт?",
     "invalidCredentials": "Невірний email або пароль",
     "emailTaken": "Цей email вже використовується",
-    "accountBlocked": "Акаунт заблоковано"
+    "accountBlocked": "Акаунт заблоковано",
+    "nameRequired": "Ім'я обов'язкове",
+    "minLength": "Мінімальна довжина",
+    "maxLength": "Максимальна довжина",
+    "weakPassword": "Слабкий пароль",
+    "nameOnlySpaces": "Не можна вводити лише пробіли",
+    "emailRequired": "Електронна адреса обов'язкова",
+    "ageRequired": "Вік обов'язковий",
+    "ageMin": "Вік має бути не менше 14 років",
+    "ageMax": "Введіть реальний вік (до 100)",
+    "namePlaceholder": "Приклад",
+    "emailPlaceholder": "example@gmail.com",
+    "agePlaceholder": "18",
+    "addUser": "Додати користувача"
   },
   "ai": {
     "title": "ШІ-підбір снастей",
@@ -87,6 +116,8 @@
   },
   "admin": {
     "usersTitle": "Користувачі",
+    "userCardTitle": "Користувач",
+    "userId": "ID користувача",
     "role": "Роль",
     "status": "Статус",
     "active": "Активний",
@@ -95,7 +126,8 @@
     "unblock": "Розблокувати",
     "delete": "Видалити",
     "confirmDelete": "Видалити цього користувача?",
-    "cannotModifySelf": "Не можна змінити власний акаунт"
+    "cannotModifySelf": "Не можна змінити власний акаунт",
+    "usersEmpty": "Список користувачів порожній"
   },
   "common": {
     "loading": "Завантаження...",

@@ -1,7 +1,9 @@
 import { useForm } from "react-hook-form";
 import type { UserData, UserFormProps } from "../types";
 import { Button } from "../../../components/ui/Button";
+import { useTranslation } from "react-i18next";
 export function UserForm({ onAddUser }: UserFormProps) {
+  const { t } = useTranslation();
   const {
     register,
     handleSubmit,
@@ -20,24 +22,23 @@ export function UserForm({ onAddUser }: UserFormProps) {
     onAddUser(userData);
     reset();
   };
-
   return (
     <form
       onSubmit={handleSubmit(handleFormSubmit)}
       className="p-4 border rounded bg-body-tertiary"
     >
       <div className="mb-3">
-        <label className="form-label">Введіть ваше ім'я</label>
+        <label className="form-label">{t("auth.name")}</label>
         <input
           type="text"
-          placeholder="example"
+          placeholder={t("auth.namePlaceholder")}
           className={`form-control ${errors.userName ? "is-invalid" : ""}`}
           {...register("userName", {
-            required: "Ім'я обов'язкове",
-            minLength: { value: 2, message: "Мінімум 2 символи" },
-            maxLength: { value: 30, message: "Максимум 30 символів" },
+            required: t("auth.nameRequired"),
+            minLength: { value: 2, message: `${t("auth.minLength")}: 2` },
+            maxLength: { value: 30, message: `${t("auth.maxLength")}: 30` },
             validate: (value) =>
-              value.trim().length >= 2 || "Не можна вводити лише пробіли",
+              value.trim().length >= 2 || t("auth.nameOnlySpaces"),
           })}
         />
         {errors.userName && (
@@ -45,16 +46,16 @@ export function UserForm({ onAddUser }: UserFormProps) {
         )}
       </div>
       <div className="mb-3">
-        <label className="form-label">Введіть електронну адресу</label>
+        <label className="form-label">{t("auth.email")}</label>
         <input
           type="email"
-          placeholder="example@gmail.com"
+          placeholder={t("auth.emailPlaceholder")}
           className={`form-control ${errors.userEmail ? "is-invalid" : ""}`}
           {...register("userEmail", {
-            required: "Email обов'язковий",
+            required: t("auth.emailRequired"),
             pattern: {
               value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
-              message: "Введіть коректний email (наприклад, user@gmail.com)",
+              message: `${t("common.invalidEmail")} (user@gmail.com)`,
             },
           })}
         />
@@ -63,16 +64,16 @@ export function UserForm({ onAddUser }: UserFormProps) {
         )}
       </div>
       <div className="mb-3">
-        <label className="form-label">Введіть ваш вік</label>
+        <label className="form-label">{t("auth.userAge")}</label>
         <input
           type="number"
-          placeholder="18"
+          placeholder={t("auth.agePlaceholder")}
           className={`form-control ${errors.userAge ? "is-invalid" : ""}`}
           {...register("userAge", {
             valueAsNumber: true,
-            required: "Вкажіть вік",
-            min: { value: 14, message: "Вік має бути не менше 14 років" },
-            max: { value: 100, message: "Введіть реальний вік (до 100)" },
+            required: t("auth.ageRequired"),
+            min: { value: 14, message: t("auth.ageMin") },
+            max: { value: 100, message: t("auth.ageMax") },
           })}
         />
         {errors.userAge && (
@@ -80,7 +81,7 @@ export function UserForm({ onAddUser }: UserFormProps) {
         )}
       </div>
       <Button type="submit" variant="primary" className="w-100">
-        Додати користувача
+        {t("auth.addUser")}
       </Button>
     </form>
   );

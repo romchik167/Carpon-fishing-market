@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import type { ProductSearchProps } from "../types";
 import { Button } from "../../../components/ui/Button";
+import { useTranslation } from "react-i18next";
 export function ProductSearch({ onSearch }: ProductSearchProps) {
+  const { t } = useTranslation();
   const [searchTerm, setSearchTerm] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
@@ -23,14 +25,14 @@ export function ProductSearch({ onSearch }: ProductSearchProps) {
         className="form-control"
         ref={inputRef}
         value={searchTerm}
-        placeholder="введіть назву товару"
+        placeholder={t("catalog.searchPlaceholder")}
         onChange={(e) => {
           setSearchTerm(e.target.value);
         }}
       />
       {searchTerm.length >= 3 && (
         <Button variant="danger" size="sm" onClick={clearSearchTerm}>
-          очистити
+          {t("catalog.clear")}
         </Button>
       )}
     </div>
