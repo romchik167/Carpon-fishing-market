@@ -92,6 +92,11 @@
     "sum": "Сумма",
     "payable": "К оплате"
   },
+  "productDetails": {
+    "notFound": "Товар не найден",
+    "backToCatalog": "Назад в каталог",
+    "outOfStock": "Нет в наличии"
+  },
   "auth": {
     "loginTitle": "Вход",
     "registerTitle": "Регистрация",
@@ -119,18 +124,6 @@
     "emailPlaceholder": "example@gmail.com",
     "agePlaceholder": "18",
     "addUser": "Добавить пользователя"
-  },
-  "ai": {
-    "title": "ИИ-подбор снастей",
-    "speciesLabel": "На какую рыбу?",
-    "waterLabel": "Водоём",
-    "waterLake": "Озеро / пруд",
-    "waterRiver": "Река",
-    "budgetLabel": "Бюджет",
-    "notesPlaceholder": "Дополнительные пожелания...",
-    "submit": "Подобрать комплект",
-    "loading": "Подбираю снасти...",
-    "unavailable": "ИИ-помощник временно недоступен"
   },
   "admin": {
     "usersTitle": "Пользователи",

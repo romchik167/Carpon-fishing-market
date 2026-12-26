@@ -92,6 +92,11 @@
     "sum": "Total",
     "payable": "Total to pay"
   },
+  "productDetails": {
+    "notFound": "Product not found",
+    "backToCatalog": "Back to catalog",
+    "outOfStock": "Out of stock"
+  },
   "auth": {
     "loginTitle": "Log in",
     "registerTitle": "Sign up",
@@ -119,18 +124,6 @@
     "emailPlaceholder": "example@gmail.com",
     "agePlaceholder": "18",
     "addUser": "Add user"
-  },
-  "ai": {
-    "title": "AI Tackle Finder",
-    "speciesLabel": "Target fish?",
-    "waterLabel": "Water type",
-    "waterLake": "Lake / pond",
-    "waterRiver": "River",
-    "budgetLabel": "Budget",
-    "notesPlaceholder": "Extra preferences...",
-    "submit": "Find setup",
-    "loading": "Finding gear...",
-    "unavailable": "AI assistant is temporarily unavailable"
   },
   "admin": {
     "usersTitle": "Users",

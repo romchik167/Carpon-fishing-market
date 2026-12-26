@@ -92,6 +92,11 @@
     "sum": "Сума",
     "payable": "До сплати"
   },
+  "productDetails": {
+    "notFound": "Товар не знайдено",
+    "backToCatalog": "Назад до каталогу",
+    "outOfStock": "Немає в наявності"
+  },
   "auth": {
     "loginTitle": "Вхід",
     "registerTitle": "Реєстрація",
@@ -119,18 +124,6 @@
     "emailPlaceholder": "example@gmail.com",
     "agePlaceholder": "18",
     "addUser": "Додати користувача"
-  },
-  "ai": {
-    "title": "ШІ-підбір снастей",
-    "speciesLabel": "На яку рибу?",
-    "waterLabel": "Водойма",
-    "waterLake": "Озеро / ставок",
-    "waterRiver": "Річка",
-    "budgetLabel": "Бюджет",
-    "notesPlaceholder": "Додаткові побажання...",
-    "submit": "Підібрати комплект",
-    "loading": "Підбираю снасті...",
-    "unavailable": "ШІ-помічник тимчасово недоступний"
   },
   "admin": {
     "usersTitle": "Користувачі",
