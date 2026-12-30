@@ -160,5 +160,16 @@
     "nameDesc": "Name (Z → A)",
     "priceAsc": "Price: low to high",
     "priceDesc": "Price: high to low"
+  },
+  "hero": {
+    "eyebrow": "Season is calling",
+    "title": "Time to hit the bank",
+    "subtitle": "Fresh morning air, quiet water, and the thrill of the next run. Pick the tackle that fits your style — and enjoy every session.",
+    "cta": "Browse catalog",
+    "featuredBadge": "Worth a look",
+    "nextFeatured": "Another item",
+    "viewItem": "View details",
+    "statModels": "items in catalog",
+    "statFromPrice": "starting from"
   }
 }
