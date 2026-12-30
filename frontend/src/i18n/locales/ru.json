@@ -90,7 +90,8 @@
     "pricePerItem": "Цена за штуку",
     "quantity": "Количество",
     "sum": "Сумма",
-    "payable": "К оплате"
+    "payable": "К оплате",
+    "checkoutHint": "Оформление будет доступно после входа в аккаунт"
   },
   "productDetails": {
     "notFound": "Товар не найден",

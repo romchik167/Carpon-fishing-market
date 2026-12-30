@@ -90,7 +90,8 @@
     "pricePerItem": "Price per item",
     "quantity": "Quantity",
     "sum": "Total",
-    "payable": "Total to pay"
+    "payable": "Total to pay",
+    "checkoutHint": "Checkout will be available after signing in"
   },
   "productDetails": {
     "notFound": "Product not found",

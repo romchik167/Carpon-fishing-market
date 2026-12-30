@@ -90,7 +90,8 @@
     "pricePerItem": "Ціна за штуку",
     "quantity": "Кількість",
     "sum": "Сума",
-    "payable": "До сплати"
+    "payable": "До сплати",
+    "checkoutHint": "Оформлення буде доступне після входу в акаунт"
   },
   "productDetails": {
     "notFound": "Товар не знайдено",
