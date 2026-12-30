@@ -96,3 +96,14 @@ a:hover {
   text-decoration: none;
   color: inherit;
 }
+
+.hero-banner {
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(15, 118, 110, 0.35),
+      transparent 55%
+    ),
+    linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid var(--bs-border-color);
+}

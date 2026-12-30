@@ -8,6 +8,7 @@ import type {
 } from "../features/products/types";
 import { Button } from "../components/ui/Button";
 import { useTranslation } from "react-i18next";
+import { HeroBanner } from "../components/HeroBanner";
 const PRODUCTS_SORT_OPTIONS: ProductsSortOption[] = [
   "default",
   "nameAsc",
@@ -86,47 +87,52 @@ export function CatalogPage() {
     }
   });
   return (
-    <div className="mt-5 d-flex flex-column gap-2">
-      <ProductSearch onSearch={setSearchQuery} />
-      <div className="d-flex justify-content-between align-items-center gap-2 flex-wrap">
-        <div className="d-flex gap-2 flex-wrap">
-          {PRODUCTS_CATEGORY_OPTIONS.map((productCategoriesItem) => {
-            return (
-              <Button
-                size="sm"
-                key={productCategoriesItem.value}
-                variant={
-                  selectedCategory === productCategoriesItem.value
-                    ? "primary"
-                    : "outline-secondary"
-                }
-                onClick={() => setSelectedCategory(productCategoriesItem.value)}
-              >
-                {t(`categories.${productCategoriesItem.value}`)}
-              </Button>
-            );
-          })}
+    <div>
+      <HeroBanner />
+      <div className="mt-2 d-flex flex-column gap-2" id="catalog">
+        <ProductSearch onSearch={setSearchQuery} />
+        <div className="d-flex justify-content-between align-items-center gap-2 flex-wrap">
+          <div className="d-flex gap-2 flex-wrap">
+            {PRODUCTS_CATEGORY_OPTIONS.map((productCategoriesItem) => {
+              return (
+                <Button
+                  size="sm"
+                  key={productCategoriesItem.value}
+                  variant={
+                    selectedCategory === productCategoriesItem.value
+                      ? "primary"
+                      : "outline-secondary"
+                  }
+                  onClick={() =>
+                    setSelectedCategory(productCategoriesItem.value)
+                  }
+                >
+                  {t(`categories.${productCategoriesItem.value}`)}
+                </Button>
+              );
+            })}
+          </div>
+          <select
+            className="form-select w-auto"
+            aria-label={t("sort.label")}
+            onChange={(e) => setSortBy(e.target.value as ProductsSortOption)}
+            value={sortBy}
+          >
+            {PRODUCTS_SORT_OPTIONS.map((option) => {
+              return (
+                <option key={option} value={option}>
+                  {t(`sort.${option}`)}
+                </option>
+              );
+            })}
+          </select>
         </div>
-        <select
-          className="form-select w-auto"
-          aria-label={t("sort.label")}
-          onChange={(e) => setSortBy(e.target.value as ProductsSortOption)}
-          value={sortBy}
-        >
-          {PRODUCTS_SORT_OPTIONS.map((option) => {
-            return (
-              <option key={option} value={option}>
-                {t(`sort.${option}`)}
-              </option>
-            );
-          })}
-        </select>
+        {visibleProducts.length === 0 ? (
+          <h5>{t("catalog.empty")}</h5>
+        ) : (
+          <ProductsList products={visibleProducts} />
+        )}
       </div>
-      {visibleProducts.length === 0 ? (
-        <h5>{t("catalog.empty")}</h5>
-      ) : (
-        <ProductsList products={visibleProducts} />
-      )}
     </div>
   );
 }
