@@ -66,6 +66,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     (acc, cartItem) => acc + cartItem.product.price * cartItem.count,
     0,
   );
+  const clearCart = () => setCartItems([]);
   return (
     <CartContext.Provider
       value={{
@@ -75,6 +76,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         changeCartItemQuantity,
         addCartItem,
         deleteCartItem,
+        clearCart,
       }}
     >
       {children}

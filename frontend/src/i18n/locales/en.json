@@ -44,12 +44,30 @@
     "pieces": "pcs",
     "clear": "Clear",
     "products": {
-      "1": { "title": "Shimano Ultegra 14000 XTD Reel", "specs": "Gear ratio 4.3:1, weight 645 g, 5+1 bearings" },
-      "2": { "title": "Fox Horizon X4 13ft 3.5lb Carp Rod", "specs": "Length 3.96 m, test 3.5 lb, 50 mm butt ring, 2 sections" },
-      "3": { "title": "Delkim Txi-D 3+1 Bite Alarm Set", "specs": "3 alarms + receiver, water-resistant, vibration sensor" },
-      "4": { "title": "Daiwa Emblem 45 SCW QD Reel", "specs": "45 mm spool, gear ratio 4.9:1, quick drag" },
-      "5": { "title": "Korda Funnel Web PVA System 7m", "specs": "25 mm diameter, 7 m length, all-season dissolving" },
-      "6": { "title": "Sportex Catapult CS-4 Spod 13ft 5.5lb Rod", "specs": "Length 3.96 m, test 5.5 lb, T800 carbon" }
+      "1": {
+        "title": "Shimano Ultegra 14000 XTD Reel",
+        "specs": "Gear ratio 4.3:1, weight 645 g, 5+1 bearings"
+      },
+      "2": {
+        "title": "Fox Horizon X4 13ft 3.5lb Carp Rod",
+        "specs": "Length 3.96 m, test 3.5 lb, 50 mm butt ring, 2 sections"
+      },
+      "3": {
+        "title": "Delkim Txi-D 3+1 Bite Alarm Set",
+        "specs": "3 alarms + receiver, water-resistant, vibration sensor"
+      },
+      "4": {
+        "title": "Daiwa Emblem 45 SCW QD Reel",
+        "specs": "45 mm spool, gear ratio 4.9:1, quick drag"
+      },
+      "5": {
+        "title": "Korda Funnel Web PVA System 7m",
+        "specs": "25 mm diameter, 7 m length, all-season dissolving"
+      },
+      "6": {
+        "title": "Sportex Catapult CS-4 Spod 13ft 5.5lb Rod",
+        "specs": "Length 3.96 m, test 5.5 lb, T800 carbon"
+      }
     }
   },
   "cart": {
@@ -72,7 +90,13 @@
     "pricePerItem": "Price per item",
     "quantity": "Quantity",
     "sum": "Total",
-    "payable": "Total to pay"
+    "payable": "Total to pay",
+    "checkoutHint": "Checkout will be available after signing in"
+  },
+  "productDetails": {
+    "notFound": "Product not found",
+    "backToCatalog": "Back to catalog",
+    "outOfStock": "Out of stock"
   },
   "auth": {
     "loginTitle": "Log in",
@@ -102,18 +126,6 @@
     "agePlaceholder": "18",
     "addUser": "Add user"
   },
-  "ai": {
-    "title": "AI Tackle Finder",
-    "speciesLabel": "Target fish?",
-    "waterLabel": "Water type",
-    "waterLake": "Lake / pond",
-    "waterRiver": "River",
-    "budgetLabel": "Budget",
-    "notesPlaceholder": "Extra preferences...",
-    "submit": "Find setup",
-    "loading": "Finding gear...",
-    "unavailable": "AI assistant is temporarily unavailable"
-  },
   "admin": {
     "usersTitle": "Users",
     "userCardTitle": "User",
@@ -140,5 +152,13 @@
     "goHome": "Go home",
     "requiredField": "Required field",
     "invalidEmail": "Invalid email"
+  },
+  "sort": {
+    "label": "Sort by",
+    "default": "Default",
+    "nameAsc": "Name (A → Z)",
+    "nameDesc": "Name (Z → A)",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low"
   }
 }

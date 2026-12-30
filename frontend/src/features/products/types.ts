@@ -4,6 +4,8 @@ export interface ProductsCategoryOptions {
   value: ProductsCategoryFilter;
   label: string;
 }
+export type ProductsSortOption =  "default" | "nameAsc" | "nameDesc" | "priceAsc" | "priceDesc";
+
 export interface Product {
   productId: number;
   title: string;
