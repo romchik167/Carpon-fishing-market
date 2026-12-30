@@ -93,7 +93,7 @@ export function CatalogPage() {
           {PRODUCTS_CATEGORY_OPTIONS.map((productCategoriesItem) => {
             return (
               <Button
-                size="lg"
+                size="sm"
                 key={productCategoriesItem.value}
                 variant={
                   selectedCategory === productCategoriesItem.value

@@ -7,7 +7,7 @@ export function Header() {
   const { totalQuantity } = useCart();
   const { t } = useTranslation();
   return (
-    <nav className="container-fluid navbar bg-light border rounded px-3 py-2 mb-3 flex-wrap gap-2">
+    <nav className="container-fluid navbar border rounded px-3 py-2 mb-3 flex-wrap gap-2 app-surface">
       <Link
         to="/"
         className="navbar-brand fw-bold mb-0"
@@ -22,7 +22,7 @@ export function Header() {
           className="d-flex align-items-center gap-2 fw-semibold"
         >
           <span>{t("nav.cart")}</span>
-          <span className="badge text-dark rounded-pill">
+          <span className="badge rounded-pill badge-accent">
             {totalQuantity}
           </span>
         </Link>

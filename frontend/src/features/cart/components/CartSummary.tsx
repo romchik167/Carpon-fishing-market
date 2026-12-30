@@ -24,7 +24,7 @@ export function CartSummary() {
         })}
       </div>
       <div className="border-top pt-2 text-end">
-        <span className="fw-bold fs-5">
+        <span className="text-accent fw-semibold">
           {t("cart.payable")} {cartSum} {t("catalog.currency")}
         </span>
       </div>

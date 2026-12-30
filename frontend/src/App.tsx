@@ -11,7 +11,7 @@ function App() {
   return (
     <BrowserRouter>
       <CartProvider>
-        <div className="container-fluid py-4 px-4">
+        <div className="container-fluid py-3 py-md-4 px-3 px-md-4">
           <Header />
           <Routes>
             <Route element={<CatalogPage />} path="/"></Route>

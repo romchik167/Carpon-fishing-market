@@ -1,10 +1,25 @@
-:root {
+[data-bs-theme="dark"] {
+  --bs-body-bg: #0f172a;
+  --bs-body-bg-rgb: 15, 23, 42;
+  --bs-body-color: #f1f5f9;
+  --bs-body-color-rgb: 241, 245, 249;
+  --bs-secondary-color: #94a3b8;
+  --bs-secondary-color-rgb: 148, 163, 184;
+  --bs-secondary-bg: #1e293b;
+  --bs-secondary-bg-rgb: 30, 41, 59;
+  --bs-tertiary-bg: #1e293b;
+  --bs-tertiary-bg-rgb: 30, 41, 59;
+  --bs-border-color: #334155;
+  --bs-border-color-translucent: rgba(148, 163, 184, 0.2);
   --bs-primary: #0f766e;
   --bs-primary-rgb: 15, 118, 110;
-  --bs-link-color: #0f766e;
-  --bs-link-color-rgb: 15, 118, 110;
-  --bs-link-hover-color: #115e59;
-  --bs-link-hover-color-rgb: 17, 94, 89;
+  --bs-link-color: #2dd4bf;
+  --bs-link-color-rgb: 45, 212, 191;
+  --bs-link-hover-color: #5eead4;
+  --bs-link-hover-color-rgb: 94, 234, 212;
+  --app-surface: #1e293b;
+  --app-accent: #f59e0b;
+  --app-accent-text: #fbbf24;
 }
 
 .btn-primary {
@@ -14,32 +29,68 @@
   --bs-btn-hover-color: #ffffff;
   --bs-btn-hover-bg: #115e59;
   --bs-btn-hover-border-color: #115e59;
-  --bs-btn-focus-shadow-rgb: 15, 118, 110;
+  --bs-btn-focus-shadow-rgb: 45, 212, 191;
   --bs-btn-active-color: #ffffff;
   --bs-btn-active-bg: #134e4a;
   --bs-btn-active-border-color: #134e4a;
-  --bs-btn-disabled-color: #ffffff;
-  --bs-btn-disabled-bg: #0f766e;
-  --bs-btn-disabled-border-color: #0f766e;
+  --bs-btn-disabled-color: #cbd5e1;
+  --bs-btn-disabled-bg: #334155;
+  --bs-btn-disabled-border-color: #334155;
 }
 
 .btn-outline-primary {
-  --bs-btn-color: #0f766e;
-  --bs-btn-border-color: #0f766e;
+  --bs-btn-color: #2dd4bf;
+  --bs-btn-border-color: #14b8a6;
   --bs-btn-hover-color: #ffffff;
   --bs-btn-hover-bg: #0f766e;
   --bs-btn-hover-border-color: #0f766e;
-  --bs-btn-focus-shadow-rgb: 15, 118, 110;
+  --bs-btn-focus-shadow-rgb: 45, 212, 191;
   --bs-btn-active-color: #ffffff;
   --bs-btn-active-bg: #115e59;
   --bs-btn-active-border-color: #115e59;
-  --bs-btn-disabled-color: #0f766e;
-  --bs-btn-disabled-border-color: #0f766e;
+  --bs-btn-disabled-color: #64748b;
+  --bs-btn-disabled-border-color: #475569;
 }
+.card {
+  --bs-card-bg: var(--app-surface);
+  --bs-card-border-color: var(--bs-border-color);
+}
+
+.form-control,
+.form-select {
+  background-color: var(--app-surface);
+  border-color: var(--bs-border-color);
+  color: var(--bs-body-color);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--app-surface);
+  border-color: #2dd4bf;
+  color: var(--bs-body-color);
+  box-shadow: 0 0 0 0.25rem rgba(45, 212, 191, 0.2);
+}
+
+/* Короткі класи для шапки, лічильника й цін */
+.app-surface {
+  background-color: var(--app-surface);
+  border-color: var(--bs-border-color);
+}
+
+.badge-accent {
+  background-color: var(--app-accent);
+  color: #0f172a;
+}
+
+.text-accent {
+  color: var(--app-accent-text);
+}
+
 body {
   margin: 0;
   min-height: 100vh;
 }
+
 a,
 a:hover {
   text-decoration: none;

@@ -33,7 +33,7 @@ export function ProductCard({ product }: ProductCardProps) {
           {t(`categories.${category}`)}
         </span>
         <div className="d-flex justify-content-between text-muted small">
-          <span>
+          <span className="text-accent fw-semibold">
             {price} {t("catalog.currency")}
           </span>
           <span>
